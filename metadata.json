@@ -1,0 +1,5 @@
+{
+  "name": "TubeFetch AI",
+  "description": "A modern, AI-powered YouTube video analyzer and downloader interface featuring resolution selection and video summarization.",
+  "requestFramePermissions": []
+}
